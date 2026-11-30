@@ -1,6 +1,7 @@
 name: Vibe Coding Security Shield
 
 on:
+  workflow_dispatch:
   push:
     branches: [main, master, develop]
   pull_request:
